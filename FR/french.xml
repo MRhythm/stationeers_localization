@@ -1089,7 +1089,7 @@ Vous pouvez recharger une {THING:ItemGasCanisterWater} en l'attachant à la sect
 		<RecordThing>
 			<Key>EntityRoosterBlack</Key>
 			<Value>Entité : coq noir</Value>
-			<Description>C'est un coq. Il est noir.</Description>
+			<Description>C'est un coq noir.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>EntityRoosterBrown</Key>
@@ -1762,7 +1762,7 @@ Filtres disponibles :
 		<RecordThing>
 			<Key>ItemReagentMix</Key>
 			<Value>Mélange de réactifs</Value>
-			<Description>Le mélange de réactifs renferme un grand potentiel. C'est un mélange de {LINK:OrePage;minerais} indifférenciés, il est produit par le {THING:StructureRecycler} et peut être introduit dans la {THING:StructureCentrifuge} pour séparer et récupérer les matériaux individuels. Le mélange de réactifs est également produit par le {THING:StructureFurnace} lorsque le contenu actuel est éjecté sans fondre un lingot spécifique.</Description>
+			<Description>Le mélange de réactifs renferme un grand potentiel. Ce mélange de {LINK:OrePage;minerais} indifférenciés est produit par le {THING:StructureRecycler} et peut être introduit dans la {THING:StructureCentrifuge} pour séparer et récupérer les matériaux individuels. Le mélange de réactifs est également produit par le {THING:StructureFurnace} lorsque le contenu actuel est éjecté sans fondre un lingot spécifique.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemRoadFlare</Key>
@@ -1809,7 +1809,7 @@ Il incorpore également une fonction de verrouillage/déverrouillage pour évite
 		<RecordThing>
 			<Key>ItemSpacepack</Key>
 			<Value>Propulseur dorsal avancé</Value>
-			<Description>Le propulseur dorsal avancé {LINK:CHAC;CHAC} n'est pas "techniquement" un réacteur à combustion dorsal, c'est un propulseur à gaz. Il peut être alimenté par n'importe quel gaz, tant que la pression interne de la {LINK:AtmosphericsPage;bouteille de gaz} est supérieure à la pression extérieure ambiante. Si la pression externe est plus élevée, le sac à dos spatial ne fonctionnera pas.
+			<Description>Le propulseur dorsal avancé {LINK:CHAC;CHAC} n'est pas, à proprement parler, un réacteur à combustion dorsal, c'est un propulseur à gaz. Il peut être alimenté par n'importe quel gaz, tant que la pression interne de la {LINK:AtmosphericsPage;bouteille de gaz} est supérieure à la pression extérieure ambiante. Si la pression externe est plus élevée, le sac à dos spatial ne fonctionnera pas.
 Indispensable pour la construction, l'exploitation minière et les déplacements en général, il dispose de dix emplacements de stockage et permet aux {LINK:Stationeers;Stationeers} de voler à 5 m/s, par rapport au {THING:ItemJetpackBasic} limité à 3 m/s ou au {THING:ItemHardJetpack} limité à 8 m/s.
 Ajuster la valeur de poussée modifie votre taux d'accélération, tandis qu'activer le stabilisateur permet au sac à dos spatial de rester en vol stationnaire à une hauteur donnée.
 
@@ -2992,7 +2992,7 @@ Pour améliorer le cadre, il faut utiliser des {THING:ItemIronSheets} et un {THI
 		<RecordThing>
 			<Key>ItemLeadOre</Key>
 			<Value>Minerai de plomb</Value>
-			<Description>Le plomb est un élément chimique avec le symbole "Pb". C'est un métal dense et lourd avec un faible point de fusion. Le plomb est utilisé pour fabriquer diverses choses telles que des {LINK:IngotPage;alliages} comme {THING:ItemSolderIngot} et des munitions.</Description>
+			<Description>Le plomb est un élément chimique de symbole "Pb". C'est un métal dense et lourd dont le point de fusion est relativement bas. Le plomb est utilisé pour fabriquer diverses choses telles que des {LINK:IngotPage;alliages} comme {THING:ItemSolderIngot} et des munitions.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>WeaponRifleEnergy</Key>
@@ -5320,6 +5320,20 @@ Pour ce faire :
 		<RecordThing>
 			<Key>ItemKitAdvancedFurnace</Key>
 			<Value>Kit (Fourneau avancé)</Value>
+			<Description/>
+		</RecordThing>
+		<RecordThing>
+			<Key>StructureForge</Key>
+			<Value>Forge</Value>
+			<Description>La forge nécessite un environnement en apesanteur pour fonctionner. Elle double le rendement de production des super-alliages lorsque les étapes de forgeage sont correctement suivies.
+Une fois la température et la pression de la forge comprises dans les plages requises pour l’alliage, actionnez le levier de progression. Les indicateurs de température et de pression afficheront alors les nouvelles valeurs à atteindre.
+Ajustez la température et la pression pour atteindre ces nouvelles plages, puis actionnez de nouveau le levier de progression pour passer à l’étape suivante.
+Lorsque toutes les étapes sont terminées, les quatre voyants deviennent bleus et le rendement de production est doublé.
+Si la température ou la pression sort des plages autorisées pour l’alliage, le processus de forgeage est réinitialisé.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemKitForge</Key>
+			<Value>Kit (Forge)</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
@@ -9582,7 +9596,7 @@ Vous pouvez l'améliorer en utilisant la {THING:ItemGasCanisterSmart} pour obten
 		<RecordThing>
 			<Key>StructureShower</Key>
 			<Value>Douche</Value>
-			<Description>Le moyen le plus rapide de se débarrasser d'une faible hygiène. Vous devez enlever votre {THING:UniformOrangeJumpSuit} et {THING:ItemEvaSuit} lors de l'utilisation de la {THING:StructureShower}. Elle produit de l'{GAS:PollutedWater} lorsqu'elle est utilisée. L'{GAS:PollutedWater} interférera avec de nombreux autres systèmes utilisant de l'{GAS:Water}, alors assurez-vous de la collecter et de le traiter avec un {THING:StructureWaterPurifier} ou de la jeter.</Description>
+			<Description>Le moyen le plus rapide de se débarrasser d'une faible hygiène. Vous devez enlever votre {THING:UniformOrangeJumpSuit} et {THING:ItemEvaSuit} lors de l'utilisation de la {THING:StructureShower}. Elle produit de l'{GAS:PollutedWater} lorsqu'elle est utilisée. L'{GAS:PollutedWater} interférera avec de nombreux autres systèmes utilisant de l'{GAS:Water}, alors assurez-vous de la collecter et de la traiter avec un {THING:StructureWaterPurifier} ou de la jeter.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemHandSanitizer</Key>
@@ -9597,7 +9611,7 @@ Vous pouvez l'améliorer en utilisant la {THING:ItemGasCanisterSmart} pour obten
 		<RecordThing>
 			<Key>StructureShowerPowered</Key>
 			<Value>Douche (alimentée)</Value>
-			<Description>Le moyen le plus rapide de se débarrasser d'une faible hygiène. Vous devez enlever votre {THING:UniformOrangeJumpSuit} et {THING:ItemEvaSuit} lors de l'utilisation de la {THING:StructureShowerPowered}. Elle produit de l'{GAS:PollutedWater} lorsqu'elle est utilisée. L'{GAS:PollutedWater} interférera avec de nombreux autres systèmes utilisant de l'{GAS:Water}, alors assurez-vous de la collecter et de le traiter avec un {THING:StructureWaterPurifier} ou de la jeter.</Description>
+			<Description>Le moyen le plus rapide de se débarrasser d'une faible hygiène. Vous devez enlever votre {THING:UniformOrangeJumpSuit} et {THING:ItemEvaSuit} lors de l'utilisation de la {THING:StructureShowerPowered}. Elle produit de l'{GAS:PollutedWater} lorsqu'elle est utilisée. L'{GAS:PollutedWater} interférera avec de nombreux autres systèmes utilisant de l'{GAS:Water}, alors assurez-vous de la collecter et de la traiter avec un {THING:StructureWaterPurifier} ou de la jeter.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemFlashlight</Key>
@@ -10493,7 +10507,8 @@ Il existe également la {THING:ItemCableCoil} et la {THING:ItemCableCoilHeavy}.<
 		<RecordThing>
 			<Key>DynamicPayloadDeliveryContainer</Key>
 			<Value>Conteneur de largage</Value>
-			<Description>Lorsqu’il est fixé à une {THING:StructureRocketLargePayloadBay}, le {THING:DynamicPayloadDeliveryContainer} peut être déployé en orbite basse pour larguer des fournitures à n’importe quel emplacement de la carte.</Description>
+			<Description>Lorsqu’il est fixé à une {THING:StructureRocketLargePayloadBay} ou {THING:StructureLargePayloadBay}, le {THING:DynamicPayloadDeliveryContainer} peut être déployé en orbite basse pour larguer des fournitures à n’importe quel emplacement de la carte.
+Pour le fixer dans la baie, utilisez la {THING:ItemWrench}.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>ItemKitPayloadDeliveryContainer</Key>
@@ -10522,6 +10537,19 @@ Définissez la zone de largage en réglant les variables logiques PositionX et P
 			<Description>Un kit permettant d’assembler une soute de largage de grande capacité pour fusée.</Description>
 		</RecordThing>
 		<RecordThing>
+			<Key>StructureLargePayloadBay</Key>
+			<Value>Baie de charge utile orbitale</Value>
+			<Description>La {THING:StructureLargePayloadBay} sert de point de fixation pour le {THING:DynamicPayloadDeliveryContainer}.
+Utilisez la {THING:ItemWrench} pour fixer le {THING:DynamicPayloadDeliveryContainer} à l’emplacement de charge utile.
+Définissez la position de déploiement en réglant les variables logiques PositionX et PositionZ de l’appareil à l’aide des molettes.
+Actionnez le levier de déploiement (ouverture) pour envoyer le {THING:DynamicPayloadDeliveryContainer} vers sa destination.
+Le {THING:DynamicPayloadDeliveryContainer} doit être fermé par soudure avant de pouvoir être déployé.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemKitLargePayloadBay</Key>
+			<Value>Kit (Baie de charge utile orbitale)</Value>
+		</RecordThing>
+		<RecordThing>
 			<Key>ItemDefibrillator</Key>
 			<Value>Défibrillateur</Value>
 			<Description>Un appareil médical portable utilisé pour réanimer un {LINK:Stationeers;Stationeer} en arrêt cardiaque en délivrant une décharge électrique contrôlée.</Description>
@@ -10543,12 +10571,12 @@ Définissez la zone de largage en réglant les variables logiques PositionX et P
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleChair</Key>
-			<Value>Siège de module d'équipage</Value>
+			<Value>Siège (module d’équipage)</Value>
 			<Description>Siège pour équiper une fusée. Tant que le siège est occupé, la fusée ne peut voyager qu'entre les passerelles de lancement, et le siège ne peut être quitté que lorsque la fusée est posée sur l'une d'elles.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleScreen</Key>
-			<Value>Écran de module d'équipage</Value>
+			<Value>Écran (module d’équipage)e</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
@@ -10557,8 +10585,13 @@ Définissez la zone de largage en réglant les variables logiques PositionX et P
 			<Description/>
 		</RecordThing>
 		<RecordThing>
+			<Key>ItemKitCrewModule</Key>
+			<Value>Kit (Module d’équipage)</Value>
+			<Description/>
+		</RecordThing>
+		<RecordThing>
 			<Key>StructureCrewUmbilical</Key>
-			<Value>Omibilical (Équipage)</Value>
+			<Value>Omibilical (module d’équipage)</Value>
 			<Description>Interface reliant un module d’équipage à une structure externe.</Description>
 		</RecordThing>
 		<RecordThing>
@@ -11031,7 +11064,7 @@ Les poches d'eau disparaissent une fois vidées.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleFuselage</Key>
-			<Value>Fuselage de module d'équipage (type C)</Value>
+			<Value>Fuselage (module d’équipage, type C)</Value>
 			<Description>Compartiment d'équipage aérodynamique pour fusées. Embarquez en interagissant avec le module.</Description>
 		</RecordThing>
 		<RecordThing>
@@ -11061,12 +11094,12 @@ Les poches d'eau disparaissent une fois vidées.</Description>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModulePassiveVent</Key>
-			<Value>Ventilation passive de module d'équipage</Value>
+			<Value>Ventilation passive (module d’équipage)</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleActiveVent</Key>
-			<Value>Ventilation active de module d'équipage</Value>
+			<Value>Ventilation active (module d’équipage)</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
@@ -11085,7 +11118,7 @@ Les emplacements restants sont destinés aux outils, avec 2 emplacements supplé
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleFuselageSimple</Key>
-			<Value>Fuselage de module d'équipage (type A)</Value>
+			<Value>Fuselage (module d’équipage, type A)</Value>
 			<Description>Compartiment d'équipage compact pour fusées. Embarquez en interagissant avec le module.</Description>
 		</RecordThing>
 		<RecordThing>
@@ -11115,7 +11148,7 @@ Les emplacements restants sont destinés aux outils, avec 2 emplacements supplé
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewBulkhead</Key>
-			<Value>Cloison de module d'équipage</Value>
+			<Value>Cloison (module d’équipage)</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
@@ -11125,7 +11158,7 @@ Les emplacements restants sont destinés aux outils, avec 2 emplacements supplé
 		</RecordThing>
 		<RecordThing>
 			<Key>StructureCrewModuleLight</Key>
-			<Value>Lampe de module d'équipage</Value>
+			<Value>Lampe (module d’équipage)</Value>
 			<Description/>
 		</RecordThing>
 		<RecordThing>
@@ -12070,6 +12103,29 @@ Le module doit être connecté à un module de stockage de ressources de fusée 
 			<Key>StructureStairwellMiddle</Key>
 			<Value>Escalier (sans porte)</Value>
 			<Description>Un escalier autonome de 3x1.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>ItemKitPylonMicrowaveOrbital</Key>
+			<Value>Kit (Pylône à micro-ondes orbital)</Value>
+			<Description/>
+		</RecordThing>
+		<RecordThing>
+			<Key>StructurePowerPylonMicrowaveOrbital</Key>
+			<Value>Pylône à micro-ondes orbital</Value>
+			<Description>Les pylônes à micro-ondes permettent de transférer de l’énergie et des données entre une station au sol et une station orbitale.
+Comme les pylônes électriques, ils relient et fusionnent deux réseaux de câbles, permettant ainsi de communiquer avec une station orbitale ou de transmettre l’excédent d’énergie solaire depuis l’orbite vers la surface.
+Un pylône à micro-ondes orbital ne peut être construit qu’en orbite basse et doit être relié à un {THING:StructurePowerPylonMicrowaveGround}. Il doit disposer d’une ligne de visée dégagée vers le sol.
+Utilisez la vis de réglage pour définir la cible, puis actionnez le levier pour établir la connexion.
+La désactivation de l’un des pylônes ou la présence d’un obstacle sur le trajet du signal interrompt la liaison. La cible ne peut pas être modifiée tant que le pylône est activé.</Description>
+		</RecordThing>
+		<RecordThing>
+			<Key>StructurePowerPylonMicrowaveGround</Key>
+			<Value>Pylône à micro-ondes terrestre</Value>
+			<Description>Les pylônes à micro-ondes permettent de transférer de l’énergie et des données entre une station au sol et une station orbitale.
+Comme les pylônes électriques, ils relient et fusionnent deux réseaux de câbles, permettant ainsi de communiquer avec une station orbitale ou de transmettre l’excédent d’énergie solaire depuis l’orbite vers la surface.
+Un pylône à micro-ondes terrestre est construit à la surface et doit être relié à un {THING:StructurePowerPylonMicrowaveOrbital}. Il doit disposer d’une ligne de visée dégagée vers le ciel.
+Utilisez la vis de réglage pour définir la cible, puis actionnez le levier pour établir la connexion.
+La désactivation de l’un des pylônes ou la présence d’un obstacle sur le trajet du signal interrompt la liaison. La cible ne peut pas être modifiée tant que le pylône est activé.</Description>
 		</RecordThing>
 	</Things>
 	<Slots>
@@ -21395,7 +21451,7 @@ Condition utilisée : abs(a) &gt; float.epsilon * 8
 		</Record>
 		<Record>
 			<Key>SiloDeconstruct</Key>
-			<Value>Votre Silo doit être vide avant de le déconstruire.</Value>
+			<Value>Votre silo doit être vide avant de le déconstruire.</Value>
 		</Record>
 		<Record>
 			<Key>PressEnterToContinue</Key>
@@ -33029,6 +33085,10 @@ Veuillez patienter, ou utiliser un terminal de communication séparé</Value>
 			<Value>{LOCAL:Item} fournit {LOCAL:Power} d'énergie</Value>
 		</Record>
 		<Record>
+			<Key>PayloadWeldToOpenClose</Key>
+			<Value>Outil de soudage nécessaire pour ouvrir ou fermer</Value>
+		</Record>
+		<Record>
 			<Key>CanReplaceFuselage</Key>
 			<Value>Peut remplacer d'autres fuselages en tenant un {LOCAL:Tool}</Value>
 		</Record>
@@ -33131,6 +33191,30 @@ Veuillez patienter, ou utiliser un terminal de communication séparé</Value>
 		<Record>
 			<Key>DeviceNoPayload</Key>
 			<Value>{LOCAL:Thing} n'a pas de charge utile</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayPayloadNotSealed</Key>
+			<Value>La charge utile doit être fermée par soudure</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayDropPathBlocked</Key>
+			<Value>La trajectoire de largage est obstruée</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayReady</Key>
+			<Value>Prêt pour le déploiement</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayDeploying</Key>
+			<Value>Déploiement en cours</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayTargetX</Key>
+			<Value>Cible X &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+		</Record>
+		<Record>
+			<Key>PayloadBayTargetZ</Key>
+			<Value>Cible Z &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
 		</Record>
 		<Record>
 			<Key>EntityStarving</Key>
@@ -33488,6 +33572,312 @@ Veuillez patienter, ou utiliser un terminal de communication séparé</Value>
 		<Record>
 			<Key>ActionTarget</Key>
 			<Value>Cible </Value>
+		</Record>
+		<Record>
+			<Key>CrewChairHeading</Key>
+			<Value>Connexion à l’écran</Value>
+		</Record>
+		<Record>
+			<Key>CrewChairDescription</Key>
+			<Value>Actuellement connecté à {LOCAL:Thing}</Value>
+		</Record>
+		<Record>
+			<Key>LogicTypeCurrentNodeType</Key>
+			<Value>Renvoie le NodeType sous forme d’entier pour la position actuelle de la fusée</Value>
+		</Record>
+		<Record>
+			<Key>LogicTypeTargetNodeType</Key>
+			<Value>Renvoie le NodeType sous forme d’entier pour la position cible de la fusée</Value>
+		</Record>
+		<Record>
+			<Key>LogicTypeEnergyConvected</Key>
+			<Value>Énergie échangée par convection avec l’environnement lors du dernier cycle atmosphérique, en joules. Une valeur positive indique une perte de chaleur de l’atmosphère interne (refroidissement), tandis qu’une valeur négative indique un apport de chaleur.</Value>
+		</Record>
+		<Record>
+			<Key>LogicTypeEnergyRadiated</Key>
+			<Value>Énergie échangée par rayonnement avec l’environnement lors du dernier cycle atmosphérique, en joules, après prise en compte du chauffage solaire. Une valeur positive indique une perte de chaleur de l’atmosphère interne (refroidissement), tandis qu’une valeur négative indique un apport de chaleur.</Value>
+		</Record>
+		<Record>
+			<Key>Inject</Key>
+			<Value>Injecter</Value>
+		</Record>
+		<Record>
+			<Key>ForceDefecate</Key>
+			<Value>Forcer les besoins naturels</Value>
+		</Record>
+		<Record>
+			<Key>GForce</Key>
+			<Value>Force G</Value>
+		</Record>
+		<Record>
+			<Key>BreathingEfficiency</Key>
+			<Value>Respiration</Value>
+		</Record>
+		<Record>
+			<Key>UndergoingAcceleration</Key>
+			<Value>Soumis à une forte accélération.</Value>
+		</Record>
+		<Record>
+			<Key>MedicalEffectsDescription</Key>
+			<Value>Effets provoqués artificiellement</Value>
+		</Record>
+		<Record>
+			<Key>CryoStatusHeading</Key>
+			<Value>État</Value>
+		</Record>
+		<Record>
+			<Key>HealingHeading</Key>
+			<Value>Guérison médicalement induite</Value>
+		</Record>
+		<Record>
+			<Key>CryogenicHealingHeading</Key>
+			<Value>Guérison cryogénique</Value>
+		</Record>
+		<Record>
+			<Key>StimulantHeading</Key>
+			<Value>Stimulation médicalement induite</Value>
+		</Record>
+		<Record>
+			<Key>LifeSuspendedHeader</Key>
+			<Value>Vie suspendue</Value>
+		</Record>
+		<Record>
+			<Key>LifeSuspendedDescription</Key>
+			<Value>Les processus métaboliques sont suspendus.</Value>
+		</Record>
+		<Record>
+			<Key>StunnedHeading</Key>
+			<Value>Étourdissement médicalement induit</Value>
+		</Record>
+		<Record>
+			<Key>SanitationDescription</Key>
+			<Value>Vous aurez bientôt besoin de vous soulager. Trouvez des &lt;color=yellow&gt;toilettes&lt;/color&gt;
+ou utilisez un &lt;color=yellow&gt;sac à déchets&lt;/color&gt;, sinon vous risquez de souiller votre &lt;color=yellow&gt;combinaison&lt;/color&gt;.</Value>
+		</Record>
+		<Record>
+			<Key>SoiledHeading</Key>
+			<Value>Environnement souillé</Value>
+		</Record>
+		<Record>
+			<Key>SoiledDescription</Key>
+			<Value>Votre environnement actuel vous expose à de l’&lt;color=orange&gt;eau polluée&lt;/color&gt;.
+Éloignez-vous ou purgez votre &lt;color=yellow&gt;combinaison&lt;/color&gt; pour éliminer cette contamination.</Value>
+		</Record>
+		<Record>
+			<Key>SanitationPacketFull</Key>
+			<Value>{LOCAL:Thing} est plein</Value>
+		</Record>
+		<Record>
+			<Key>DefecateSuitFail</Key>
+			<Value>Échec : combinaison portée</Value>
+		</Record>
+		<Record>
+			<Key>DefecateNeedFail</Key>
+			<Value>Échec : aucun besoin naturel</Value>
+		</Record>
+		<Record>
+			<Key>DefecatePacketFull</Key>
+			<Value>Échec : poche pleine</Value>
+		</Record>
+		<Record>
+			<Key>DifficultyCannotDefecateThroughSuit</Key>
+			<Value>Faire ses &lt;color=yellow&gt;besoins&lt;/color&gt; dans une &lt;color=white&gt;combinaison&lt;/color&gt; est &lt;color=red&gt;désactivé&lt;/color&gt;</Value>
+		</Record>
+		<Record>
+			<Key>GravityDescription</Key>
+			<Value>Accélération gravitationnelle exercée sur la fusée, en m/s.</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionHealthDamage</Key>
+			<Value>Quantité totale de dégâts affectant la santé de l’entité</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionStunDamage</Key>
+			<Value>Quantité de dégâts d’étourdissement subis par l’entité</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionDispense</Key>
+			<Value>Déclenche une distribution unique, utilisée en mode logique pour les dispositifs d’exportation.</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionDispenseSlot</Key>
+			<Value>Définissez l’indice d’un article stocké pour le distribuer une seule fois. Après distribution, la valeur est réinitialisée à -1. Une valeur de -1 indique l’inactivité.</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionSettingInput2</Key>
+			<Value>Réglage de l’entrée 2.</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionSettingOutput2</Key>
+			<Value>Réglage de la sortie 2.</Value>
+		</Record>
+		<Record>
+			<Key>LogicDescriptionAdvance</Key>
+			<Value>Définissez la valeur sur 1 pour actionner le levier de progression et passer à l’étape suivante du processus.</Value>
+		</Record>
+		<Record>
+			<Key>ForgeRequiresZeroGravity</Key>
+			<Value>Nécessite un environnement en apesanteur pour fonctionner</Value>
+		</Record>
+		<Record>
+			<Key>ForgeAdvance</Key>
+			<Value>Progresser</Value>
+		</Record>
+		<Record>
+			<Key>ForgeTargetTemperature</Key>
+			<Value>Température {LOCAL:Current} Cible {LOCAL:Min} - {LOCAL:Max}</Value>
+		</Record>
+		<Record>
+			<Key>ForgeTargetPressure</Key>
+			<Value>Pression {LOCAL:Current} Cible {LOCAL:Min} - {LOCAL:Max}</Value>
+		</Record>
+		<Record>
+			<Key>DeviceOutputCrewModule</Key>
+			<Value>Enverra vers la &lt;color=white&gt;sortie&lt;/color&gt; de {LOCAL:Thing}</Value>
+		</Record>
+		<Record>
+			<Key>CableRunTooLong</Key>
+			<Value>La section de câble est trop longue</Value>
+		</Record>
+		<Record>
+			<Key>CableRunNoValidTarget</Key>
+			<Value>Aucune cible valide pour cette section de câble</Value>
+		</Record>
+		<Record>
+			<Key>CableRunNotEnoughCable</Key>
+			<Value>Quantité insuffisante de &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt; (&lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt;) pour cette section</Value>
+		</Record>
+		<Record>
+			<Key>CableRunLength</Key>
+			<Value>Pose de &lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt; × {LOCAL:Cable} (coût : &lt;color=yellow&gt;{LOCAL:Cost}&lt;/color&gt; × &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt;)</Value>
+		</Record>
+		<Record>
+			<Key>LoadingScreenDeserializingPylons</Key>
+			<Value>Désérialisation des pylônes</Value>
+		</Record>
+		<Record>
+			<Key>CableRunNoCoil</Key>
+			<Value>Aucun câble disponible pour la pose</Value>
+		</Record>
+		<Record>
+			<Key>BulkheadMustBeCentered</Key>
+			<Value>Une &lt;color=green&gt;cloison d’équipage&lt;/color&gt; doit être placée sur la colonne centrale du &lt;color=green&gt;fuselage&lt;/color&gt;</Value>
+		</Record>
+		<Record>
+			<Key>UnableToDeploy</Key>
+			<Value>Impossible de déployer</Value>
+		</Record>
+		<Record>
+			<Key>DeviceOutputNetworkInvalid</Key>
+			<Value>Le réseau de &lt;color=yellow&gt;sortie&lt;/color&gt; est invalide</Value>
+		</Record>
+		<Record>
+			<Key>RocketLowOrbit</Key>
+			<Value>Orbite basse</Value>
+		</Record>
+		<Record>
+			<Key>RocketActionDeploying</Key>
+			<Value>Déploiement en cours</Value>
+		</Record>
+		<Record>
+			<Key>DeviceNetworkInvalidSpecified</Key>
+			<Value>Le réseau &lt;color=yellow&gt;{LOCAL:NETWORK}&lt;/color&gt; est invalide</Value>
+		</Record>
+		<Record>
+			<Key>OrSubstitute</Key>
+			<Value> ou {LOCAL:Value}</Value>
+		</Record>
+		<Record>
+			<Key>NoNeedToEat</Key>
+			<Value>La &lt;color=green&gt;faim&lt;/color&gt; est désactivée</Value>
+		</Record>
+		<Record>
+			<Key>NoNeedToDrink</Key>
+			<Value>La &lt;color=green&gt;soif&lt;/color&gt; est désactivée</Value>
+		</Record>
+		<Record>
+			<Key>PylonLink</Key>
+			<Value>Liaison</Value>
+		</Record>
+		<Record>
+			<Key>PylonStartLink</Key>
+			<Value>Commencer la liaison</Value>
+		</Record>
+		<Record>
+			<Key>PylonCompleteLink</Key>
+			<Value>Terminer la liaison - {LOCAL:Quantity} câbles</Value>
+		</Record>
+		<Record>
+			<Key>PylonUnlink</Key>
+			<Value>Déconnecter</Value>
+		</Record>
+		<Record>
+			<Key>ConnectionLimitReached</Key>
+			<Value>Limite de connexions atteinte</Value>
+		</Record>
+		<Record>
+			<Key>PylonStartNodeTooFar</Key>
+			<Value>Le nœud de départ est trop éloigné</Value>
+		</Record>
+		<Record>
+			<Key>PylonNeedCablesToLink</Key>
+			<Value>{LOCAL:Quantity} câbles nécessaires pour terminer la liaison</Value>
+		</Record>
+		<Record>
+			<Key>PylonCantConnect</Key>
+			<Value>Connexion impossible</Value>
+		</Record>
+		<Record>
+			<Key>PylonTerminusNeedsPylon</Key>
+			<Value>Les terminaux doivent être reliés par un pylône</Value>
+		</Record>
+		<Record>
+			<Key>PylonPathObstructed</Key>
+			<Value>Le passage du câble est obstrué</Value>
+		</Record>
+		<Record>
+			<Key>PylonNoConnectionsToUnlink</Key>
+			<Value>Aucune connexion à supprimer</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonNoTarget</Key>
+			<Value>Aucune cible</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonTargetLocked</Key>
+			<Value>Désactivez le pylône pour changer de cible</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonNoTargetsAvailable</Key>
+			<Value>Aucun pylône disponible comme cible</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonNeedsTarget</Key>
+			<Value>Sélectionnez d’abord une cible</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonTargetUnavailable</Key>
+			<Value>{LOCAL:Name} est indisponible</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonOrbitOnly</Key>
+			<Value>Construction possible uniquement en orbite</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonGroundOnly</Key>
+			<Value>Construction impossible en orbite</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonNotInRocket</Key>
+			<Value>Construction impossible à l’intérieur d’une fusée</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonPathBlocked</Key>
+			<Value>Le trajet du signal du pylône à micro-ondes est obstrué par {LOCAL:Name}</Value>
+		</Record>
+		<Record>
+			<Key>MicrowavePylonPathBlockedTerrain</Key>
+			<Value>Le trajet du signal du pylône à micro-ondes est obstrué par le terrain</Value>
 		</Record>
 	</GameStrings>
 	<GameTip/>
